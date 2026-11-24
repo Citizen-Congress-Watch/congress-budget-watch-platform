@@ -1,4 +1,4 @@
-import{i as r}from"./gql-Dn8iX-Jl.js";import{j as d}from"./jsx-runtime-BbkRxZwx.js";r(`
+import{i as r}from"./gql-4ysOcBr6.js";import{j as d}from"./jsx-runtime-BbkRxZwx.js";r(`
   query GetBudgetsWithGovernment {
     budgets {
       id
