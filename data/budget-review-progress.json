@@ -1,6 +1,6 @@
 {
   "year": 115,
-  "generatedAt": "2026-10-29T00:36:27.442005+00:00",
+  "generatedAt": "2026-11-27T03:28:30.937780+00:00",
   "sources": {
     "governmentIndex": "gov_index.xlsx",
     "meetingSearch": "https://ly-budget.openfun.app/",
@@ -28,7 +28,7 @@
     "reviewedAgencies": 203,
     "uploadedAgencies": 186,
     "notReviewedAgencies": 36,
-    "matchedMeetings": 58
+    "matchedMeetings": 60
   },
   "agencies": [
     {
@@ -98,10 +98,22 @@
       "itemCode": "1",
       "name": "行政院",
       "status": "uploaded",
-      "reviewedMeetingCount": 10,
-      "latestReviewDate": "2026-07-16",
+      "reviewedMeetingCount": 12,
+      "latestReviewDate": "2026-12-03",
       "uploadedProposalCount": 2,
       "meetings": [
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
         {
           "id": "委員會-11-5-20-22",
           "date": "2026-07-16",
@@ -119,18 +131,6 @@
           "date": "2026-07-02",
           "name": "第11屆第5會期內政委員會第18次全體委員會議",
           "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
-        },
-        {
-          "id": "委員會-11-5-22-16",
-          "date": "2026-06-17",
-          "name": "第11屆第5會期教育及文化委員會第16次全體委員會議",
-          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-22-16"
-        },
-        {
-          "id": "委員會-11-5-20-16",
-          "date": "2026-06-01",
-          "name": "第11屆第5會期財政委員會第16次全體委員會議",
-          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
         }
       ]
     },
@@ -415,10 +415,22 @@
       "itemCode": "18",
       "name": "公共工程委員會",
       "status": "uploaded",
-      "reviewedMeetingCount": 1,
-      "latestReviewDate": "2026-05-20",
+      "reviewedMeetingCount": 3,
+      "latestReviewDate": "2026-12-03",
       "uploadedProposalCount": 26,
       "meetings": [
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
         {
           "id": "委員會-11-5-23-14",
           "date": "2026-05-20",
@@ -2786,10 +2798,22 @@
       "itemCode": "1",
       "name": "交通部",
       "status": "uploaded",
-      "reviewedMeetingCount": 9,
-      "latestReviewDate": "2026-06-24",
+      "reviewedMeetingCount": 11,
+      "latestReviewDate": "2026-12-03",
       "uploadedProposalCount": 58,
       "meetings": [
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
         {
           "id": "委員會-11-5-23-20",
           "date": "2026-06-24",
@@ -2807,18 +2831,6 @@
           "date": "2026-06-10",
           "name": "第11屆第5會期交通委員會第18次全體委員會議",
           "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-18"
-        },
-        {
-          "id": "委員會-11-5-23-18",
-          "date": "2026-06-11",
-          "name": "第11屆第5會期交通委員會第18次全體委員會議",
-          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-18"
-        },
-        {
-          "id": "委員會-11-5-23-15",
-          "date": "2026-05-25",
-          "name": "第11屆第5會期交通委員會第15次全體委員會議",
-          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
         }
       ]
     },
@@ -2922,10 +2934,22 @@
       "itemCode": "5",
       "name": "運輸研究所",
       "status": "uploaded",
-      "reviewedMeetingCount": 1,
-      "latestReviewDate": "2026-05-20",
+      "reviewedMeetingCount": 3,
+      "latestReviewDate": "2026-12-03",
       "uploadedProposalCount": 12,
       "meetings": [
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
         {
           "id": "委員會-11-5-23-14",
           "date": "2026-05-20",
@@ -3826,10 +3850,22 @@
       "itemCode": "1",
       "name": "數位發展部",
       "status": "uploaded",
-      "reviewedMeetingCount": 4,
-      "latestReviewDate": "2026-07-02",
+      "reviewedMeetingCount": 6,
+      "latestReviewDate": "2026-12-03",
       "uploadedProposalCount": 62,
       "meetings": [
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
         {
           "id": "委員會-11-5-23-21",
           "date": "2026-06-29",
@@ -3847,12 +3883,6 @@
           "date": "2026-07-02",
           "name": "第11屆第5會期交通委員會第21次全體委員會議",
           "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
-        },
-        {
-          "id": "委員會-11-5-23-19",
-          "date": "2026-06-17",
-          "name": "第11屆第5會期交通委員會第19次全體委員會議",
-          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-19"
         }
       ]
     },
