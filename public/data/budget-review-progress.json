@@ -1,6 +1,6 @@
 {
   "year": 115,
-  "generatedAt": "2026-11-30T02:25:24.235434+00:00",
+  "generatedAt": "2026-12-06T02:02:32.842874+00:00",
   "sources": {
     "governmentIndex": "gov_index.xlsx",
     "meetingSearch": "https://ly-budget.openfun.app/",
@@ -25,10 +25,10 @@
   ],
   "summary": {
     "totalAgencies": 239,
-    "reviewedAgencies": 186,
+    "reviewedAgencies": 203,
     "uploadedAgencies": 186,
-    "notReviewedAgencies": 53,
-    "matchedMeetings": 0
+    "notReviewedAgencies": 36,
+    "matchedMeetings": 63
   },
   "agencies": [
     {
@@ -98,10 +98,41 @@
       "itemCode": "1",
       "name": "行政院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 13,
+      "latestReviewDate": "2026-12-07",
       "uploadedProposalCount": 2,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-20-8",
+          "date": "2026-12-07",
+          "name": "第11屆第6會期財政委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-20-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-5-20-22",
+          "date": "2026-07-16",
+          "name": "第11屆第5會期財政委員會第22次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-22"
+        },
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-07-01",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        }
+      ]
     },
     {
       "id": "2-2",
@@ -110,10 +141,23 @@
       "itemCode": "2",
       "name": "主計總處",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-12-07",
       "uploadedProposalCount": 61,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-20-8",
+          "date": "2026-12-07",
+          "name": "第11屆第6會期財政委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-20-8"
+        },
+        {
+          "id": "委員會-11-5-20-12",
+          "date": "2026-05-06",
+          "name": "第11屆第5會期財政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-12"
+        }
+      ]
     },
     {
       "id": "2-3",
@@ -122,10 +166,17 @@
       "itemCode": "3",
       "name": "人事行政總處",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-20",
       "uploadedProposalCount": 32,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-20",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "2-4",
@@ -146,10 +197,17 @@
       "itemCode": "5",
       "name": "國立故宮博物院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-17",
       "uploadedProposalCount": 100,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-22-16",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期教育及文化委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-22-16"
+        }
+      ]
     },
     {
       "id": "2-6",
@@ -158,10 +216,17 @@
       "itemCode": "6",
       "name": "國家發展委員會",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-27",
       "uploadedProposalCount": 71,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-15",
+          "date": "2026-05-27",
+          "name": "第11屆第5會期經濟委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-15"
+        }
+      ]
     },
     {
       "id": "2-7",
@@ -181,11 +246,24 @@
       "parentName": "行政院主管",
       "itemCode": "8",
       "name": "原住民族委員會",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-07-01",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        },
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        }
+      ]
     },
     {
       "id": "2-9",
@@ -193,11 +271,24 @@
       "parentName": "行政院主管",
       "itemCode": "9",
       "name": "原住民族文化發展中心",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-07-01",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        },
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        }
+      ]
     },
     {
       "id": "2-10",
@@ -242,10 +333,17 @@
       "itemCode": "13",
       "name": "公平交易委員會",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-04",
       "uploadedProposalCount": 51,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-16",
+          "date": "2026-06-04",
+          "name": "第11屆第5會期經濟委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-16"
+        }
+      ]
     },
     {
       "id": "2-14",
@@ -254,10 +352,17 @@
       "itemCode": "14",
       "name": "國家通訊傳播委員會",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-24",
       "uploadedProposalCount": 35,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-20",
+          "date": "2026-06-24",
+          "name": "第11屆第5會期交通委員會第20次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-20"
+        }
+      ]
     },
     {
       "id": "2-15",
@@ -265,11 +370,18 @@
       "parentName": "行政院主管",
       "itemCode": "15",
       "name": "大陸委員會",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-29",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        }
+      ]
     },
     {
       "id": "2-16",
@@ -277,11 +389,18 @@
       "parentName": "行政院主管",
       "itemCode": "16",
       "name": "國家運輸安全調查委員會",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-17",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-19",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期交通委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-19"
+        }
+      ]
     },
     {
       "id": "2-17",
@@ -302,10 +421,29 @@
       "itemCode": "18",
       "name": "公共工程委員會",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 3,
+      "latestReviewDate": "2026-12-03",
       "uploadedProposalCount": 26,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-5-23-14",
+          "date": "2026-05-20",
+          "name": "第11屆第5會期交通委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-14"
+        }
+      ]
     },
     {
       "id": "3-1",
@@ -326,10 +464,17 @@
       "itemCode": "1",
       "name": "司法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 45,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-2",
@@ -338,10 +483,17 @@
       "itemCode": "2",
       "name": "最高法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-3",
@@ -350,10 +502,17 @@
       "itemCode": "3",
       "name": "最高行政法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-4",
@@ -362,10 +521,17 @@
       "itemCode": "4",
       "name": "臺北高等行政法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-5",
@@ -374,10 +540,17 @@
       "itemCode": "5",
       "name": "臺中高等行政法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-6",
@@ -386,10 +559,17 @@
       "itemCode": "6",
       "name": "高雄高等行政法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-7",
@@ -398,10 +578,17 @@
       "itemCode": "7",
       "name": "懲戒法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-8",
@@ -422,10 +609,17 @@
       "itemCode": "9",
       "name": "智慧財產及商業法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-10",
@@ -434,10 +628,17 @@
       "itemCode": "10",
       "name": "臺灣高等法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-11",
@@ -446,10 +647,17 @@
       "itemCode": "11",
       "name": "臺灣高等法院臺中分院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-12",
@@ -458,10 +666,17 @@
       "itemCode": "12",
       "name": "臺灣高等法院臺南分院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-13",
@@ -470,10 +685,17 @@
       "itemCode": "13",
       "name": "臺灣高等法院高雄分院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-14",
@@ -482,10 +704,17 @@
       "itemCode": "14",
       "name": "臺灣高等法院花蓮分院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-15",
@@ -494,10 +723,17 @@
       "itemCode": "15",
       "name": "臺灣臺北地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-16",
@@ -506,10 +742,17 @@
       "itemCode": "16",
       "name": "臺灣士林地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-17",
@@ -518,10 +761,17 @@
       "itemCode": "17",
       "name": "臺灣新北地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-18",
@@ -530,10 +780,17 @@
       "itemCode": "18",
       "name": "臺灣桃園地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-19",
@@ -542,10 +799,17 @@
       "itemCode": "19",
       "name": "臺灣新竹地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-20",
@@ -554,10 +818,17 @@
       "itemCode": "20",
       "name": "臺灣苗栗地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-21",
@@ -566,10 +837,17 @@
       "itemCode": "21",
       "name": "臺灣臺中地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-22",
@@ -578,10 +856,17 @@
       "itemCode": "22",
       "name": "臺灣南投地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-23",
@@ -590,10 +875,17 @@
       "itemCode": "23",
       "name": "臺灣彰化地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-24",
@@ -602,10 +894,17 @@
       "itemCode": "24",
       "name": "臺灣雲林地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-25",
@@ -614,10 +913,17 @@
       "itemCode": "25",
       "name": "臺灣嘉義地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-26",
@@ -626,10 +932,17 @@
       "itemCode": "26",
       "name": "臺灣臺南地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-27",
@@ -638,10 +951,17 @@
       "itemCode": "27",
       "name": "臺灣橋頭地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-28",
@@ -650,10 +970,17 @@
       "itemCode": "28",
       "name": "臺灣高雄地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-29",
@@ -662,10 +989,17 @@
       "itemCode": "29",
       "name": "臺灣屏東地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-30",
@@ -674,10 +1008,17 @@
       "itemCode": "30",
       "name": "臺灣臺東地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-31",
@@ -686,10 +1027,17 @@
       "itemCode": "31",
       "name": "臺灣花蓮地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-32",
@@ -698,10 +1046,17 @@
       "itemCode": "32",
       "name": "臺灣宜蘭地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-33",
@@ -710,10 +1065,17 @@
       "itemCode": "33",
       "name": "臺灣基隆地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-34",
@@ -722,10 +1084,17 @@
       "itemCode": "34",
       "name": "臺灣澎湖地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-35",
@@ -734,10 +1103,17 @@
       "itemCode": "35",
       "name": "臺灣高雄少年及家事法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-36",
@@ -746,10 +1122,17 @@
       "itemCode": "36",
       "name": "福建高等法院金門分院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-37",
@@ -758,10 +1141,17 @@
       "itemCode": "37",
       "name": "福建金門地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "4-38",
@@ -770,10 +1160,17 @@
       "itemCode": "38",
       "name": "福建連江地方法院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-14",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期司法及法制委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-14"
+        }
+      ]
     },
     {
       "id": "5-1",
@@ -782,10 +1179,23 @@
       "itemCode": "1",
       "name": "考試院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-04",
       "uploadedProposalCount": 18,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-16",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期司法及法制委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-16"
+        },
+        {
+          "id": "委員會-11-5-36-16",
+          "date": "2026-06-04",
+          "name": "第11屆第5會期司法及法制委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-16"
+        }
+      ]
     },
     {
       "id": "5-2",
@@ -794,10 +1204,23 @@
       "itemCode": "2",
       "name": "考選部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-04",
       "uploadedProposalCount": 14,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-16",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期司法及法制委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-16"
+        },
+        {
+          "id": "委員會-11-5-36-16",
+          "date": "2026-06-04",
+          "name": "第11屆第5會期司法及法制委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-16"
+        }
+      ]
     },
     {
       "id": "5-3",
@@ -806,10 +1229,23 @@
       "itemCode": "3",
       "name": "銓敘部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-04",
       "uploadedProposalCount": 19,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-16",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期司法及法制委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-16"
+        },
+        {
+          "id": "委員會-11-5-36-16",
+          "date": "2026-06-04",
+          "name": "第11屆第5會期司法及法制委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-16"
+        }
+      ]
     },
     {
       "id": "5-4",
@@ -854,10 +1290,17 @@
       "itemCode": "1",
       "name": "監察院",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-25",
       "uploadedProposalCount": 47,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-15",
+          "date": "2026-05-25",
+          "name": "第11屆第5會期司法及法制委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-15"
+        }
+      ]
     },
     {
       "id": "6-2",
@@ -866,10 +1309,29 @@
       "itemCode": "2",
       "name": "審計部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 3,
+      "latestReviewDate": "2026-12-07",
       "uploadedProposalCount": 30,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-20-8",
+          "date": "2026-12-07",
+          "name": "第11屆第6會期財政委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-20-8"
+        },
+        {
+          "id": "委員會-11-5-36-15",
+          "date": "2026-05-25",
+          "name": "第11屆第5會期司法及法制委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-15"
+        },
+        {
+          "id": "委員會-11-5-20-12",
+          "date": "2026-05-06",
+          "name": "第11屆第5會期財政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-12"
+        }
+      ]
     },
     {
       "id": "6-3",
@@ -877,11 +1339,24 @@
       "parentName": "監察院主管",
       "itemCode": "3",
       "name": "審計部臺北市審計處",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-12-07",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-20-8",
+          "date": "2026-12-07",
+          "name": "第11屆第6會期財政委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-20-8"
+        },
+        {
+          "id": "委員會-11-5-20-12",
+          "date": "2026-05-06",
+          "name": "第11屆第5會期財政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-12"
+        }
+      ]
     },
     {
       "id": "6-4",
@@ -889,11 +1364,24 @@
       "parentName": "監察院主管",
       "itemCode": "4",
       "name": "審計部新北市審計處",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-12-07",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-20-8",
+          "date": "2026-12-07",
+          "name": "第11屆第6會期財政委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-20-8"
+        },
+        {
+          "id": "委員會-11-5-20-12",
+          "date": "2026-05-06",
+          "name": "第11屆第5會期財政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-12"
+        }
+      ]
     },
     {
       "id": "6-5",
@@ -901,11 +1389,24 @@
       "parentName": "監察院主管",
       "itemCode": "5",
       "name": "審計部桃園市審計處",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-12-07",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-20-8",
+          "date": "2026-12-07",
+          "name": "第11屆第6會期財政委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-20-8"
+        },
+        {
+          "id": "委員會-11-5-20-12",
+          "date": "2026-05-06",
+          "name": "第11屆第5會期財政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-12"
+        }
+      ]
     },
     {
       "id": "6-6",
@@ -913,11 +1414,24 @@
       "parentName": "監察院主管",
       "itemCode": "6",
       "name": "審計部臺中市審計處",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-12-07",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-20-8",
+          "date": "2026-12-07",
+          "name": "第11屆第6會期財政委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-20-8"
+        },
+        {
+          "id": "委員會-11-5-20-12",
+          "date": "2026-05-06",
+          "name": "第11屆第5會期財政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-12"
+        }
+      ]
     },
     {
       "id": "6-7",
@@ -925,11 +1439,24 @@
       "parentName": "監察院主管",
       "itemCode": "7",
       "name": "審計部臺南市審計處",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-12-07",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-20-8",
+          "date": "2026-12-07",
+          "name": "第11屆第6會期財政委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-20-8"
+        },
+        {
+          "id": "委員會-11-5-20-12",
+          "date": "2026-05-06",
+          "name": "第11屆第5會期財政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-12"
+        }
+      ]
     },
     {
       "id": "6-8",
@@ -937,11 +1464,24 @@
       "parentName": "監察院主管",
       "itemCode": "8",
       "name": "審計部高雄市審計處",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-12-07",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-20-8",
+          "date": "2026-12-07",
+          "name": "第11屆第6會期財政委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-20-8"
+        },
+        {
+          "id": "委員會-11-5-20-12",
+          "date": "2026-05-06",
+          "name": "第11屆第5會期財政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-12"
+        }
+      ]
     },
     {
       "id": "7-1",
@@ -950,10 +1490,23 @@
       "itemCode": "1",
       "name": "內政部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-29",
       "uploadedProposalCount": 101,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        },
+        {
+          "id": "委員會-11-5-15-12",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期內政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-12"
+        }
+      ]
     },
     {
       "id": "7-2",
@@ -962,10 +1515,17 @@
       "itemCode": "2",
       "name": "國土管理署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 68,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-12",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期內政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-12"
+        }
+      ]
     },
     {
       "id": "7-3",
@@ -973,11 +1533,18 @@
       "parentName": "內政部主管",
       "itemCode": "3",
       "name": "警政署及所屬",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-29",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        }
+      ]
     },
     {
       "id": "7-4",
@@ -985,11 +1552,18 @@
       "parentName": "內政部主管",
       "itemCode": "4",
       "name": "中央警察大學",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-29",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        }
+      ]
     },
     {
       "id": "7-5",
@@ -997,11 +1571,18 @@
       "parentName": "內政部主管",
       "itemCode": "5",
       "name": "消防署及所屬",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-29",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        }
+      ]
     },
     {
       "id": "7-6",
@@ -1010,10 +1591,17 @@
       "itemCode": "6",
       "name": "國家公園署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 19,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-12",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期內政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-12"
+        }
+      ]
     },
     {
       "id": "7-7",
@@ -1021,11 +1609,18 @@
       "parentName": "內政部主管",
       "itemCode": "7",
       "name": "移民署",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-29",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        }
+      ]
     },
     {
       "id": "7-8",
@@ -1034,10 +1629,17 @@
       "itemCode": "8",
       "name": "建築研究所",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 7,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-12",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期內政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-12"
+        }
+      ]
     },
     {
       "id": "7-9",
@@ -1045,11 +1647,18 @@
       "parentName": "內政部主管",
       "itemCode": "9",
       "name": "空中勤務總隊",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-29",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-15-18",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期內政委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-15-18"
+        }
+      ]
     },
     {
       "id": "8-1",
@@ -1058,10 +1667,35 @@
       "itemCode": "1",
       "name": "外交部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-12-10",
       "uploadedProposalCount": 141,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-35-16",
+          "date": "2026-12-09",
+          "name": "第11屆第6會期外交及國防委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-35-16"
+        },
+        {
+          "id": "委員會-11-6-35-16",
+          "date": "2026-12-10",
+          "name": "第11屆第6會期外交及國防委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-35-16"
+        },
+        {
+          "id": "委員會-11-5-35-21",
+          "date": "2026-06-10",
+          "name": "第11屆第5會期外交及國防委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-21"
+        },
+        {
+          "id": "委員會-11-5-35-21",
+          "date": "2026-06-11",
+          "name": "第11屆第5會期外交及國防委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-21"
+        }
+      ]
     },
     {
       "id": "8-2",
@@ -1094,10 +1728,35 @@
       "itemCode": "1",
       "name": "國防部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-06-18",
       "uploadedProposalCount": 70,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-35-22",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期外交及國防委員會第22次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-22"
+        },
+        {
+          "id": "委員會-11-5-35-22",
+          "date": "2026-06-18",
+          "name": "第11屆第5會期外交及國防委員會第22次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-22"
+        },
+        {
+          "id": "委員會-11-5-35-19",
+          "date": "2026-06-01",
+          "name": "第11屆第5會期外交及國防委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-19"
+        },
+        {
+          "id": "委員會-11-5-35-17",
+          "date": "2026-05-21",
+          "name": "第11屆第5會期外交及國防委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-17"
+        }
+      ]
     },
     {
       "id": "9-2",
@@ -1106,10 +1765,35 @@
       "itemCode": "2",
       "name": "國防部所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-06-18",
       "uploadedProposalCount": 70,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-35-22",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期外交及國防委員會第22次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-22"
+        },
+        {
+          "id": "委員會-11-5-35-22",
+          "date": "2026-06-18",
+          "name": "第11屆第5會期外交及國防委員會第22次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-22"
+        },
+        {
+          "id": "委員會-11-5-35-19",
+          "date": "2026-06-01",
+          "name": "第11屆第5會期外交及國防委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-19"
+        },
+        {
+          "id": "委員會-11-5-35-17",
+          "date": "2026-05-21",
+          "name": "第11屆第5會期外交及國防委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-17"
+        }
+      ]
     },
     {
       "id": "10-1",
@@ -1118,10 +1802,41 @@
       "itemCode": "1",
       "name": "財政部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 7,
+      "latestReviewDate": "2026-07-16",
       "uploadedProposalCount": 46,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-22",
+          "date": "2026-07-16",
+          "name": "第11屆第5會期財政委員會第22次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-22"
+        },
+        {
+          "id": "委員會-11-5-20-19",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期財政委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-19"
+        },
+        {
+          "id": "委員會-11-5-20-19",
+          "date": "2026-06-18",
+          "name": "第11屆第5會期財政委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-19"
+        },
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        },
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-01",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        }
+      ]
     },
     {
       "id": "10-2",
@@ -1130,10 +1845,23 @@
       "itemCode": "2",
       "name": "國庫署",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-08",
       "uploadedProposalCount": 15,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        },
+        {
+          "id": "委員會-11-5-20-12",
+          "date": "2026-05-06",
+          "name": "第11屆第5會期財政委員會第12次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-12"
+        }
+      ]
     },
     {
       "id": "10-3",
@@ -1142,10 +1870,23 @@
       "itemCode": "3",
       "name": "賦稅署",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-03",
       "uploadedProposalCount": 44,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-01",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        },
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        }
+      ]
     },
     {
       "id": "10-4",
@@ -1154,10 +1895,23 @@
       "itemCode": "4",
       "name": "臺北國稅局",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-03",
       "uploadedProposalCount": 2,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-01",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        },
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        }
+      ]
     },
     {
       "id": "10-5",
@@ -1166,10 +1920,23 @@
       "itemCode": "5",
       "name": "高雄國稅局",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-03",
       "uploadedProposalCount": 4,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-01",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        },
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        }
+      ]
     },
     {
       "id": "10-6",
@@ -1178,10 +1945,23 @@
       "itemCode": "6",
       "name": "北區國稅局及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-03",
       "uploadedProposalCount": 7,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-01",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        },
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        }
+      ]
     },
     {
       "id": "10-7",
@@ -1190,10 +1970,23 @@
       "itemCode": "7",
       "name": "中區國稅局及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-03",
       "uploadedProposalCount": 4,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-01",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        },
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        }
+      ]
     },
     {
       "id": "10-8",
@@ -1202,10 +1995,23 @@
       "itemCode": "8",
       "name": "南區國稅局及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-03",
       "uploadedProposalCount": 3,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-01",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        },
+        {
+          "id": "委員會-11-5-20-16",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期財政委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-16"
+        }
+      ]
     },
     {
       "id": "10-9",
@@ -1214,10 +2020,17 @@
       "itemCode": "9",
       "name": "關務署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-08",
       "uploadedProposalCount": 24,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        }
+      ]
     },
     {
       "id": "10-10",
@@ -1226,10 +2039,17 @@
       "itemCode": "10",
       "name": "國有財產署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-08",
       "uploadedProposalCount": 18,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        }
+      ]
     },
     {
       "id": "10-11",
@@ -1238,10 +2058,17 @@
       "itemCode": "11",
       "name": "財政資訊中心",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-08",
       "uploadedProposalCount": 6,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        }
+      ]
     },
     {
       "id": "11-1",
@@ -1250,10 +2077,23 @@
       "itemCode": "1",
       "name": "教育部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-05-20",
       "uploadedProposalCount": 137,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-22-10",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期教育及文化委員會第10次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-22-10"
+        },
+        {
+          "id": "委員會-11-5-22-10",
+          "date": "2026-05-20",
+          "name": "第11屆第5會期教育及文化委員會第10次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-22-10"
+        }
+      ]
     },
     {
       "id": "11-2",
@@ -1334,10 +2174,17 @@
       "itemCode": "1",
       "name": "法務部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-27",
       "uploadedProposalCount": 50,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-36-15",
+          "date": "2026-05-27",
+          "name": "第11屆第5會期司法及法制委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-36-15"
+        }
+      ]
     },
     {
       "id": "12-2",
@@ -1778,10 +2625,35 @@
       "itemCode": "1",
       "name": "經濟部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-07-15",
       "uploadedProposalCount": 106,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-21",
+          "date": "2026-07-15",
+          "name": "第11屆第5會期經濟委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-21"
+        },
+        {
+          "id": "委員會-11-5-19-19",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期經濟委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-19"
+        },
+        {
+          "id": "委員會-11-5-19-18",
+          "date": "2026-06-18",
+          "name": "第11屆第5會期經濟委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-18"
+        },
+        {
+          "id": "委員會-11-5-19-17",
+          "date": "2026-06-11",
+          "name": "第11屆第5會期經濟委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-17"
+        }
+      ]
     },
     {
       "id": "13-2",
@@ -1790,10 +2662,17 @@
       "itemCode": "2",
       "name": "產業發展署",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 45,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-19",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期經濟委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-19"
+        }
+      ]
     },
     {
       "id": "13-3",
@@ -1802,10 +2681,17 @@
       "itemCode": "3",
       "name": "國際貿易署",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-18",
       "uploadedProposalCount": 20,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-18",
+          "date": "2026-06-18",
+          "name": "第11屆第5會期經濟委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-18"
+        }
+      ]
     },
     {
       "id": "13-4",
@@ -1814,10 +2700,17 @@
       "itemCode": "4",
       "name": "標準檢驗局及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 19,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-19",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期經濟委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-19"
+        }
+      ]
     },
     {
       "id": "13-5",
@@ -1826,10 +2719,17 @@
       "itemCode": "5",
       "name": "智慧財產局",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 12,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-19",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期經濟委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-19"
+        }
+      ]
     },
     {
       "id": "13-6",
@@ -1838,10 +2738,23 @@
       "itemCode": "6",
       "name": "水利署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-18",
       "uploadedProposalCount": 48,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-18",
+          "date": "2026-06-18",
+          "name": "第11屆第5會期經濟委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-18"
+        },
+        {
+          "id": "委員會-11-5-19-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期經濟委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-15"
+        }
+      ]
     },
     {
       "id": "13-7",
@@ -1850,10 +2763,17 @@
       "itemCode": "7",
       "name": "商業發展署",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 13,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-19",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期經濟委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-19"
+        }
+      ]
     },
     {
       "id": "13-8",
@@ -1862,10 +2782,17 @@
       "itemCode": "8",
       "name": "中小及新創企業署",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 22,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-19",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期經濟委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-19"
+        }
+      ]
     },
     {
       "id": "13-9",
@@ -1874,10 +2801,17 @@
       "itemCode": "9",
       "name": "產業園區管理局及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 14,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-19",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期經濟委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-19"
+        }
+      ]
     },
     {
       "id": "13-10",
@@ -1886,10 +2820,17 @@
       "itemCode": "10",
       "name": "地質調查及礦業管理中心",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-18",
       "uploadedProposalCount": 11,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-18",
+          "date": "2026-06-18",
+          "name": "第11屆第5會期經濟委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-18"
+        }
+      ]
     },
     {
       "id": "13-11",
@@ -1898,10 +2839,17 @@
       "itemCode": "11",
       "name": "能源署",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-18",
       "uploadedProposalCount": 23,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-18",
+          "date": "2026-06-18",
+          "name": "第11屆第5會期經濟委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-18"
+        }
+      ]
     },
     {
       "id": "14-1",
@@ -1910,10 +2858,41 @@
       "itemCode": "1",
       "name": "交通部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 11,
+      "latestReviewDate": "2026-12-03",
       "uploadedProposalCount": 58,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-5-23-20",
+          "date": "2026-06-24",
+          "name": "第11屆第5會期交通委員會第20次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-20"
+        },
+        {
+          "id": "委員會-11-5-23-19",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期交通委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-19"
+        },
+        {
+          "id": "委員會-11-5-23-18",
+          "date": "2026-06-10",
+          "name": "第11屆第5會期交通委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-18"
+        }
+      ]
     },
     {
       "id": "14-2",
@@ -1922,10 +2901,17 @@
       "itemCode": "2",
       "name": "民用航空局",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-17",
       "uploadedProposalCount": 31,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-19",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期交通委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-19"
+        }
+      ]
     },
     {
       "id": "14-3",
@@ -1934,10 +2920,35 @@
       "itemCode": "3",
       "name": "中央氣象署",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 14,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-25",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-27",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-14",
+          "date": "2026-05-20",
+          "name": "第11屆第5會期交通委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-14"
+        }
+      ]
     },
     {
       "id": "14-4",
@@ -1946,10 +2957,35 @@
       "itemCode": "4",
       "name": "觀光署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 24,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-25",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-27",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-14",
+          "date": "2026-05-20",
+          "name": "第11屆第5會期交通委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-14"
+        }
+      ]
     },
     {
       "id": "14-5",
@@ -1958,10 +2994,29 @@
       "itemCode": "5",
       "name": "運輸研究所",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 3,
+      "latestReviewDate": "2026-12-03",
       "uploadedProposalCount": 12,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-5-23-14",
+          "date": "2026-05-20",
+          "name": "第11屆第5會期交通委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-14"
+        }
+      ]
     },
     {
       "id": "14-6",
@@ -1970,10 +3025,35 @@
       "itemCode": "6",
       "name": "公路局及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 36,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-25",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-27",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-14",
+          "date": "2026-05-20",
+          "name": "第11屆第5會期交通委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-14"
+        }
+      ]
     },
     {
       "id": "14-7",
@@ -1982,10 +3062,17 @@
       "itemCode": "7",
       "name": "鐵道局及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-24",
       "uploadedProposalCount": 28,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-20",
+          "date": "2026-06-24",
+          "name": "第11屆第5會期交通委員會第20次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-20"
+        }
+      ]
     },
     {
       "id": "14-8",
@@ -1994,10 +3081,35 @@
       "itemCode": "8",
       "name": "航港局",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 16,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-25",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-27",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期交通委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-15"
+        },
+        {
+          "id": "委員會-11-5-23-14",
+          "date": "2026-05-20",
+          "name": "第11屆第5會期交通委員會第14次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-14"
+        }
+      ]
     },
     {
       "id": "15-1",
@@ -2006,10 +3118,23 @@
       "itemCode": "1",
       "name": "勞動部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-04",
       "uploadedProposalCount": 112,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-26-13",
+          "date": "2026-06-03",
+          "name": "第11屆第5會期社會福利及衛生環境委員會第13次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-26-13"
+        },
+        {
+          "id": "委員會-11-5-26-13",
+          "date": "2026-06-04",
+          "name": "第11屆第5會期社會福利及衛生環境委員會第13次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-26-13"
+        }
+      ]
     },
     {
       "id": "15-2",
@@ -2078,10 +3203,23 @@
       "itemCode": "1",
       "name": "農業部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-10",
       "uploadedProposalCount": 127,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-17",
+          "date": "2026-06-10",
+          "name": "第11屆第5會期經濟委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-17"
+        },
+        {
+          "id": "委員會-11-5-19-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期經濟委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-15"
+        }
+      ]
     },
     {
       "id": "16-2",
@@ -2090,10 +3228,17 @@
       "itemCode": "2",
       "name": "林業及自然保育署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 30,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期經濟委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-15"
+        }
+      ]
     },
     {
       "id": "16-3",
@@ -2102,10 +3247,17 @@
       "itemCode": "3",
       "name": "農村發展及水土保持署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 17,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期經濟委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-15"
+        }
+      ]
     },
     {
       "id": "16-4",
@@ -2306,10 +3458,17 @@
       "itemCode": "20",
       "name": "漁業署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 31,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期經濟委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-15"
+        }
+      ]
     },
     {
       "id": "16-21",
@@ -2318,10 +3477,17 @@
       "itemCode": "21",
       "name": "動植物防疫檢疫署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 26,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期經濟委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-15"
+        }
+      ]
     },
     {
       "id": "16-22",
@@ -2342,10 +3508,17 @@
       "itemCode": "23",
       "name": "農糧署及所屬",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 22,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期經濟委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-15"
+        }
+      ]
     },
     {
       "id": "16-24",
@@ -2354,10 +3527,17 @@
       "itemCode": "24",
       "name": "農田水利署",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-28",
       "uploadedProposalCount": 12,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-19-15",
+          "date": "2026-05-28",
+          "name": "第11屆第5會期經濟委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-19-15"
+        }
+      ]
     },
     {
       "id": "16-25",
@@ -2378,10 +3558,23 @@
       "itemCode": "1",
       "name": "衛生福利部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-06-18",
       "uploadedProposalCount": 256,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-26-15",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期社會福利及衛生環境委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-26-15"
+        },
+        {
+          "id": "委員會-11-5-26-15",
+          "date": "2026-06-18",
+          "name": "第11屆第5會期社會福利及衛生環境委員會第15次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-26-15"
+        }
+      ]
     },
     {
       "id": "17-2",
@@ -2462,10 +3655,17 @@
       "itemCode": "1",
       "name": "運動部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-07-01",
       "uploadedProposalCount": 128,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-22-18",
+          "date": "2026-07-01",
+          "name": "第11屆第5會期教育及文化委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-22-18"
+        }
+      ]
     },
     {
       "id": "18-2",
@@ -2486,10 +3686,23 @@
       "itemCode": "1",
       "name": "環境部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-05-21",
       "uploadedProposalCount": 132,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-26-11",
+          "date": "2026-05-20",
+          "name": "第11屆第5會期社會福利及衛生環境委員會第11次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-26-11"
+        },
+        {
+          "id": "委員會-11-5-26-11",
+          "date": "2026-05-21",
+          "name": "第11屆第5會期社會福利及衛生環境委員會第11次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-26-11"
+        }
+      ]
     },
     {
       "id": "19-2",
@@ -2558,10 +3771,17 @@
       "itemCode": "1",
       "name": "文化部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 179,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-22-18",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期教育及文化委員會第18次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-22-18"
+        }
+      ]
     },
     {
       "id": "20-2",
@@ -2690,10 +3910,41 @@
       "itemCode": "1",
       "name": "數位發展部",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 6,
+      "latestReviewDate": "2026-12-03",
       "uploadedProposalCount": 62,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-02",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-6-23-8",
+          "date": "2026-12-03",
+          "name": "第11屆第6會期交通委員會第8次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-6-23-8"
+        },
+        {
+          "id": "委員會-11-5-23-21",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期交通委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
+        },
+        {
+          "id": "委員會-11-5-23-21",
+          "date": "2026-07-01",
+          "name": "第11屆第5會期交通委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
+        },
+        {
+          "id": "委員會-11-5-23-21",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期交通委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
+        }
+      ]
     },
     {
       "id": "21-2",
@@ -2701,11 +3952,36 @@
       "parentName": "數位發展部主管",
       "itemCode": "2",
       "name": "資通安全署",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-21",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期交通委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
+        },
+        {
+          "id": "委員會-11-5-23-21",
+          "date": "2026-07-01",
+          "name": "第11屆第5會期交通委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
+        },
+        {
+          "id": "委員會-11-5-23-21",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期交通委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
+        },
+        {
+          "id": "委員會-11-5-23-19",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期交通委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-19"
+        }
+      ]
     },
     {
       "id": "21-3",
@@ -2713,11 +3989,36 @@
       "parentName": "數位發展部主管",
       "itemCode": "3",
       "name": "數位產業署",
-      "status": "notReviewed",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "status": "reviewed",
+      "reviewedMeetingCount": 4,
+      "latestReviewDate": "2026-07-02",
       "uploadedProposalCount": 0,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-23-21",
+          "date": "2026-06-29",
+          "name": "第11屆第5會期交通委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
+        },
+        {
+          "id": "委員會-11-5-23-21",
+          "date": "2026-07-01",
+          "name": "第11屆第5會期交通委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
+        },
+        {
+          "id": "委員會-11-5-23-21",
+          "date": "2026-07-02",
+          "name": "第11屆第5會期交通委員會第21次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-21"
+        },
+        {
+          "id": "委員會-11-5-23-19",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期交通委員會第19次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-23-19"
+        }
+      ]
     },
     {
       "id": "22-1",
@@ -2726,10 +4027,17 @@
       "itemCode": "1",
       "name": "僑務委員會",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-25",
       "uploadedProposalCount": 49,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-35-23",
+          "date": "2026-06-25",
+          "name": "第11屆第5會期外交及國防委員會第23次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-23"
+        }
+      ]
     },
     {
       "id": "23-1",
@@ -2738,10 +4046,17 @@
       "itemCode": "1",
       "name": "國家科學及技術委員會",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-17",
       "uploadedProposalCount": 117,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-22-16",
+          "date": "2026-06-17",
+          "name": "第11屆第5會期教育及文化委員會第16次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-22-16"
+        }
+      ]
     },
     {
       "id": "23-2",
@@ -2786,10 +4101,23 @@
       "itemCode": "1",
       "name": "金融監督管理委員會",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 2,
+      "latestReviewDate": "2026-07-16",
       "uploadedProposalCount": 44,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-22",
+          "date": "2026-07-16",
+          "name": "第11屆第5會期財政委員會第22次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-22"
+        },
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        }
+      ]
     },
     {
       "id": "24-2",
@@ -2798,10 +4126,17 @@
       "itemCode": "2",
       "name": "銀行局",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-08",
       "uploadedProposalCount": 20,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        }
+      ]
     },
     {
       "id": "24-3",
@@ -2810,10 +4145,17 @@
       "itemCode": "3",
       "name": "證券期貨局",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-08",
       "uploadedProposalCount": 17,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        }
+      ]
     },
     {
       "id": "24-4",
@@ -2822,10 +4164,17 @@
       "itemCode": "4",
       "name": "保險局",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-08",
       "uploadedProposalCount": 59,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        }
+      ]
     },
     {
       "id": "24-5",
@@ -2834,10 +4183,17 @@
       "itemCode": "5",
       "name": "檢查局",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-06-08",
       "uploadedProposalCount": 10,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-20-17",
+          "date": "2026-06-08",
+          "name": "第11屆第5會期財政委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-20-17"
+        }
+      ]
     },
     {
       "id": "25-1",
@@ -2894,10 +4250,17 @@
       "itemCode": "1",
       "name": "國軍退除役官兵輔導委員會",
       "status": "uploaded",
-      "reviewedMeetingCount": 0,
-      "latestReviewDate": null,
+      "reviewedMeetingCount": 1,
+      "latestReviewDate": "2026-05-18",
       "uploadedProposalCount": 47,
-      "meetings": []
+      "meetings": [
+        {
+          "id": "委員會-11-5-35-17",
+          "date": "2026-05-18",
+          "name": "第11屆第5會期外交及國防委員會第17次全體委員會議",
+          "dataUrl": "https://ly-budget.openfun.app/meet.php?id=%E5%A7%94%E5%93%A1%E6%9C%83-11-5-35-17"
+        }
+      ]
     }
   ]
 }
