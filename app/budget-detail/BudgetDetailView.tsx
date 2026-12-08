@@ -7,6 +7,8 @@ import type { Proposal } from "~/graphql/graphql";
 import type { TimelineItem, MergedProposalInfo } from "./helpers";
 import ProposalImageGallery from "./proposal-image-gallery";
 import { getProposalBudgetAmount } from "~/utils/proposal-budget-amount";
+import ProposalDiscussions from "./proposal-discussions";
+import { discussionEntries } from "./discussion-data";
 
 interface BudgetDetailViewProps {
   isDesktop: boolean;
@@ -32,6 +34,8 @@ interface BudgetDetailViewProps {
   showLastYearSection: boolean;
   shouldShowBudgetInfo: boolean;
   proposalKey: string;
+  discussions?: unknown;
+  isPreview?: boolean;
 }
 
 const BudgetDetailView = ({
@@ -58,6 +62,8 @@ const BudgetDetailView = ({
   showLastYearSection,
   shouldShowBudgetInfo,
   proposalKey,
+  discussions,
+  isPreview = false,
 }: BudgetDetailViewProps) => {
   const renderResultStatus = (
     fallbackClassName: string,
@@ -90,6 +96,7 @@ const BudgetDetailView = ({
   const singleImageUrl = imageUrls[0] ?? "";
   const hasReductionAmount = proposal.reductionAmount != null;
   const hasFreezeAmount = proposal.freezeAmount != null;
+  const hasDiscussions = discussionEntries(discussions).length > 0;
 
   if (isDesktop)
     return (
@@ -250,6 +257,7 @@ const BudgetDetailView = ({
                     </div>
                   </div>
                 </section>
+                <ProposalDiscussions records={discussions} />
                 {/* row 4 without a single image */}
                 {!hasSingleImage && (
                   <section className="flex">
@@ -409,9 +417,11 @@ const BudgetDetailView = ({
                   </section>
                 )}
                 {/* row 7 */}
-                <section className="mt-25 flex justify-center gap-x-10">
-                  <VoteButtons key={proposalKey} proposal={proposal} />
-                </section>
+                {!isPreview && (
+                  <section className="mt-25 flex justify-center gap-x-10">
+                    <VoteButtons key={proposalKey} proposal={proposal} />
+                  </section>
+                )}
               </div>
             </div>
           </div>
@@ -552,6 +562,16 @@ const BudgetDetailView = ({
           </div>
           {/* divider */}
           <div className="my-4 h-px w-full bg-gray-300" />
+          {hasDiscussions && (
+            <>
+              <div className="flex gap-x-10">
+                <div className="w-full min-w-0">
+                  <ProposalDiscussions records={discussions} />
+                </div>
+              </div>
+              <div className="my-4 h-px w-full bg-gray-300" />
+            </>
+          )}
           <div className="flex gap-x-10">
             <section className="flex flex-col gap-y-4">
               <p className="font-bold">預算金額</p>
@@ -663,9 +683,11 @@ const BudgetDetailView = ({
               <ProposalImageGallery imageUrls={imageUrls} />
             </>
           )}
-          <section className="gird-rows-auto mt-11 grid items-center justify-items-center gap-10">
-            <VoteButtons key={proposalKey} proposal={proposal} />
-          </section>
+          {!isPreview && (
+            <section className="gird-rows-auto mt-11 grid items-center justify-items-center gap-10">
+              <VoteButtons key={proposalKey} proposal={proposal} />
+            </section>
+          )}
         </div>
       </div>
     </>

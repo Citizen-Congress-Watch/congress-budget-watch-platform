@@ -1,3 +1,31 @@
+## Proposal discussion excerpts
+
+The budget detail page displays published `ProposalDiscussion` records after the
+proposal text. Each record belongs to one Meeting and can relate to multiple
+Proposals. Meetings are ordered by date in Asia/Taipei; their headings link to
+`Meeting.meetingRecordUrl`. The first excerpt opens initially, and later excerpts
+can be expanded. Missing or completely removed excerpts produce no section.
+Paragraph text and explicit `omission` blocks retain the exporter's order. A
+meeting's confirmed outcome is displayed separately from the proposal's result.
+
+Deploy the matching Lilith migration and CMS/GQL versions before enabling
+`VITE_DISCUSSIONS_ENABLED=true`. Existing production builds leave this flag off.
+After changing schema or queries, run `pnpm codegen`; a local backend schema can
+also be used with `GRAPHQL_SCHEMA_PATH=../Lilith/packages/ly-budget/schema.graphql`.
+Run `pnpm test:discussions` and `pnpm typecheck` for validation.
+
+`VITE_DISCUSSION_PREVIEW=true` enables `/preview/budget-discussions`, an explicitly
+labelled demonstration using public source text. It offers multiple, single and
+absent-discussion views and never writes to the backend. The second meeting's
+proposal association is unconfirmed and has no inferred outcome or Meeting ID.
+Keep this preview flag off in production.
+
+`deploy-preview.sh` builds a separate Cloud Run website, `budget-watch-web-dev`,
+in project `ccw-tw`. Its same-origin `/api/graphql` proxy targets only the dev
+GraphQL service. Run with the intended gcloud account selected, or set
+`CLOUDSDK_CORE_ACCOUNT` for that invocation. Website access policy is separate
+from the authenticated Keystone CMS.
+
 ## Project Structure
 
 ### Directory Overview
