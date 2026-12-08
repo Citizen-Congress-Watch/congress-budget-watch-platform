@@ -2,6 +2,7 @@ import { useState } from "react";
 import { ProposalDetailContent } from "~/budget-detail";
 import type { Proposal } from "~/graphql/graphql";
 import preview from "~/budget-detail/fixtures/discussion-preview.json";
+import longPreview from "~/budget-detail/fixtures/discussion-long-preview.json";
 
 export function clientLoader() {
   if (import.meta.env.VITE_DISCUSSION_PREVIEW !== "true")
@@ -10,13 +11,28 @@ export function clientLoader() {
 }
 
 export default function DiscussionPreview() {
-  const [mode, setMode] = useState("multiple");
+  const [mode, setMode] = useState("long");
   const records =
-    mode === "none"
-      ? []
-      : mode === "single"
-        ? preview.discussions.slice(0, 1)
-        : preview.discussions;
+    mode === "long"
+      ? longPreview.discussions
+      : mode === "none"
+        ? []
+        : mode === "single"
+          ? preview.discussions.slice(0, 1)
+          : preview.discussions;
+  const proposal =
+    mode === "long"
+      ? longPreview.proposal
+      : {
+          ...preview.proposal,
+          meetings: [
+            {
+              ...preview.discussions[0].meeting,
+              type: "budget_review",
+              committee: [],
+            },
+          ],
+        };
   return (
     <>
       <aside
@@ -25,13 +41,16 @@ export default function DiscussionPreview() {
       >
         <p className="font-bold">審議過程・測試版預覽</p>
         <p>
-          此頁使用真實提案與會議文字展示版面，並示範段落中略。第二場會議的配對及結果尚待確認，預覽內容不會寫入提案資料。
+          {mode === "long"
+            ? "此頁使用你提供的內政第 181 案，共 17 段討論原文與一處中略，展示長篇閱讀。內容僅供版面預覽，不會寫入提案資料。"
+            : "此頁使用真實提案與會議文字展示版面，並示範段落中略。第二場會議的配對及結果尚待確認，預覽內容不會寫入提案資料。"}
         </p>
         <div className="mt-3 flex flex-wrap gap-2">
           {[
+            ["long", "第181案・長篇"],
             ["multiple", "多場會議"],
             ["single", "單場會議"],
-            ["none", "無審議過程"],
+            ["none", "只有審議階段"],
           ].map(([value, label]) => (
             <button
               key={value}
@@ -44,14 +63,12 @@ export default function DiscussionPreview() {
             </button>
           ))}
         </div>
-        {mode !== "none" && (
-          <a href="#discussion-heading" className="mt-3 inline-block underline">
-            跳至審議過程 ↓
-          </a>
-        )}
+        <a href="#discussion-heading" className="mt-3 inline-block underline">
+          跳至審議過程 ↓
+        </a>
       </aside>
       <ProposalDetailContent
-        proposal={preview.proposal as unknown as Proposal}
+        proposal={proposal as unknown as Proposal}
         discussions={records}
         isPreview
       />

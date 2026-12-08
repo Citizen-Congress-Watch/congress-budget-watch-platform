@@ -1,10 +1,16 @@
 ## Proposal discussion excerpts
 
-The budget detail page displays published `ProposalDiscussion` records after the
-proposal text. Each record belongs to one Meeting and can relate to multiple
-Proposals. Meetings are ordered by date in Asia/Taipei; their headings link to
-`Meeting.meetingRecordUrl`. The first excerpt opens initially, and later excerpts
-can be expanded. Missing or completely removed excerpts produce no section.
+The budget detail page combines meeting stages, unfreeze history and published
+`ProposalDiscussion` records into one timeline after the proposal text. Each
+discussion belongs to one Meeting and can relate to multiple Proposals. Entries
+merge by actual Meeting ID, preserving distinct meetings on the same day and all
+excerpts within each meeting. Meetings without excerpts remain visible, including
+their historical-version links and unfreeze markers. Meetings are ordered by date
+in Asia/Taipei; headings link to `Meeting.meetingRecordUrl`. The first excerpt
+opens initially when short. Excerpts over five paragraphs or 1,200 characters
+start collapsed, with a three-line preview, paragraph count and a collapse
+control at the end. Original text and omission blocks remain intact. The section is omitted only
+when neither meeting stages nor discussion content exist.
 Paragraph text and explicit `omission` blocks retain the exporter's order. A
 meeting's confirmed outcome is displayed separately from the proposal's result.
 
@@ -16,7 +22,8 @@ Run `pnpm test:discussions` and `pnpm typecheck` for validation.
 
 `VITE_DISCUSSION_PREVIEW=true` enables `/preview/budget-discussions`, an explicitly
 labelled demonstration using public source text. It offers multiple, single and
-absent-discussion views and never writes to the backend. The second meeting's
+stage-only views, plus the supplied case 181 with 17 original paragraphs, and
+never writes to the backend. The second meeting's
 proposal association is unconfirmed and has no inferred outcome or Meeting ID.
 Keep this preview flag off in production.
 After building, `pnpm preview:discussions` serves the local preview on

@@ -28,6 +28,19 @@ export interface DiscussionEntry {
   blocks: DiscussionBlock[];
 }
 
+export function excerptReadingInfo(entry: DiscussionEntry) {
+  const paragraphs = entry.blocks.filter((block) => block.type === "paragraph");
+  const textLength = paragraphs.reduce(
+    (total, block) => total + block.text.length,
+    0
+  );
+  return {
+    paragraphCount: paragraphs.length,
+    isLong: paragraphs.length > 5 || textLength > 1200,
+    previewText: paragraphs[0]?.text ?? "",
+  };
+}
+
 export function safeSourceUrl(value: unknown): string | undefined {
   if (typeof value !== "string") return;
   try {
@@ -76,7 +89,7 @@ export function discussionEntries(records: unknown): DiscussionEntry[] {
     });
 }
 
-export function meetingLabel(entry: DiscussionEntry): string {
+export function meetingLabel(entry: Pick<DiscussionEntry, "meeting">): string {
   const date = entry.meeting.meetingDate;
   const parsed = date ? new Date(date) : undefined;
   const day =
