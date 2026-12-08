@@ -7,5 +7,8 @@ export default [
   route("/visualization/legislator/:id", "visualization/legislator/index.tsx"),
   route("/collaboration", "routes/collaboration.tsx"),
   route("/budget/:id", "budget-detail/index.tsx"),
+  ...(process.env.VITE_DISCUSSION_PREVIEW === "true"
+    ? [route("/preview/budget-discussions", "routes/discussion-preview.tsx")]
+    : []),
   route("/about", "about/index.tsx"),
 ] satisfies RouteConfig;
