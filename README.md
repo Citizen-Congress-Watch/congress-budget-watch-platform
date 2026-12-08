@@ -19,6 +19,8 @@ labelled demonstration using public source text. It offers multiple, single and
 absent-discussion views and never writes to the backend. The second meeting's
 proposal association is unconfirmed and has no inferred outcome or Meeting ID.
 Keep this preview flag off in production.
+After building, `pnpm preview:discussions` serves the local preview on
+`http://127.0.0.1:4173/preview/budget-discussions` with the same dev API proxy.
 
 `deploy-preview.sh` builds a separate Cloud Run website, `budget-watch-web-dev`,
 in project `ccw-tw`. Its same-origin `/api/graphql` proxy targets only the dev
