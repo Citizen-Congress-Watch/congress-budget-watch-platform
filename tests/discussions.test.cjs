@@ -66,6 +66,27 @@ test('keeps stages with no text and never merges different meetings on the same 
   assert.equal((html.match(/<article/g) || []).length, 2);
   assert.doesNotMatch(html, /<details/);
 });
+test('legacy missing, null or removed excerpts leave the original history intact', () => {
+  const stages = [{ ...stage('195'), historicalProposalId: '10' }, { ...stage('196'), isUnfreeze: true }];
+  const original = JSON.stringify(stages);
+  for (const value of [undefined, null, [], [{ id: 'old', meeting: { id: '195' }, excerpt: null }], [{ id: 'removed', meeting: { id: '195' }, excerpt: { blocks: [{ type: 'omission', marker: '⋯⋯' }] } }]]) {
+    const events = buildReviewTimeline(stages, value);
+    assert.equal(events.length, 2);
+    assert.equal(events[0].historicalProposalId, '10');
+    assert.equal(events[1].isUnfreeze, true);
+    assert.ok(events.every(event => event.excerpts.length === 0));
+    assert.equal(JSON.stringify(stages), original);
+  }
+});
+test('later imported excerpts fill missing meeting metadata without deleting legacy history', () => {
+  const stages = [{ ...stage('195'), meetingDate: null, meetingRecordUrl: null, historicalProposalId: '10' }];
+  const events = buildReviewTimeline(stages, [records[0]]);
+  assert.equal(events.length, 1);
+  assert.equal(events[0].excerpts.length, 1);
+  assert.equal(events[0].historicalProposalId, '10');
+  assert.equal(events[0].meetingRecordUrl, records[0].meeting.meetingRecordUrl);
+  assert.equal(events[0].meetingDate, records[0].meeting.meetingDate);
+});
 test('keeps multiple excerpts, historical versions and unfreeze markers in one meeting', () => {
   const additional = structuredClone(records[0]); additional.id = 'another-case'; additional.caseNumber = '2';
   const stages = [{ ...stage('195'), historicalProposalId: '123' }, { ...stage('195'), isUnfreeze: true }];

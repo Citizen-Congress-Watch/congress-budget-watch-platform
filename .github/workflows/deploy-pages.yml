@@ -33,8 +33,16 @@ jobs:
           version: 8
       - name: Install deps
         run: pnpm install
+      - name: Check discussion compatibility and types
+        env:
+          DISABLE_MKCERT: "1"
+        run: pnpm test:discussions && pnpm typecheck
       - name: Build
-        run: pnpm build 
+        env:
+          DISABLE_MKCERT: "1"
+          VITE_DISCUSSIONS_ENABLED: "true"
+          VITE_DISCUSSION_PREVIEW: "false"
+        run: pnpm build
       - name: Copy fallback
         run: cp build/client/index.html build/client/404.html
       - name: Write custom domain file

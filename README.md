@@ -14,8 +14,14 @@ when neither meeting stages nor discussion content exist.
 Paragraph text and explicit `omission` blocks retain the exporter's order. A
 meeting's confirmed outcome is displayed separately from the proposal's result.
 
-Deploy the matching Lilith migration and CMS/GQL versions before enabling
-`VITE_DISCUSSIONS_ENABLED=true`. Existing production builds leave this flag off.
+Discussion reads are enabled by default and can be disabled with
+`VITE_DISCUSSIONS_ENABLED=false`. They use a separate optional request: an older
+API without `proposalDiscussions` falls back to existing meeting stages, while an
+empty new table needs no placeholder records or edits to existing proposals.
+Other failures stay isolated from the main proposal query. Once published
+excerpts are imported and linked, they appear without another frontend release.
+The production workflow explicitly disables the demonstration route and runs
+the compatibility tests before building.
 After changing schema or queries, run `pnpm codegen`; a local backend schema can
 also be used with `GRAPHQL_SCHEMA_PATH=../Lilith/packages/ly-budget/schema.graphql`.
 Run `pnpm test:discussions` and `pnpm typecheck` for validation.

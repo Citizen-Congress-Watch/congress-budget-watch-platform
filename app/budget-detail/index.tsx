@@ -3,7 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useMediaQuery } from "usehooks-ts";
 import { execute } from "~/graphql/execute";
 import { GET_PROPOSAL_BY_ID_QUERY, proposalQueryKeys } from "~/queries";
-import { ERROR_REDIRECT_ROUTE } from "~/constants/endpoints";
+import { ERROR_REDIRECT_ROUTE, GQL_ENDPOINTS } from "~/constants/endpoints";
 import BudgetDetailSkeleton from "~/components/skeleton/budget-detail-skeleton";
 import {
   formatBudgetCategory,
@@ -20,6 +20,7 @@ import {
 import type { Proposal } from "~/graphql/graphql";
 import BudgetDetailView from "./BudgetDetailView";
 import { GET_PROPOSAL_DISCUSSIONS_QUERY } from "~/queries/discussion.queries";
+import { requestDiscussions } from "./discussion-request";
 
 const BudgetDetail = () => {
   const { id } = useParams();
@@ -33,8 +34,14 @@ const BudgetDetail = () => {
   });
   const discussions = useQuery({
     queryKey: [...proposalQueryKeys.detail(id!), "discussions"],
-    queryFn: () => execute(GET_PROPOSAL_DISCUSSIONS_QUERY, { id: id! }),
-    enabled: !!id && import.meta.env.VITE_DISCUSSIONS_ENABLED === "true",
+    queryFn: ({ signal }) =>
+      requestDiscussions(
+        GQL_ENDPOINTS,
+        String(GET_PROPOSAL_DISCUSSIONS_QUERY),
+        id!,
+        signal
+      ),
+    enabled: !!id && import.meta.env.VITE_DISCUSSIONS_ENABLED !== "false",
   });
 
   // Handle loading and error states
@@ -45,7 +52,7 @@ const BudgetDetail = () => {
   return (
     <ProposalDetailContent
       proposal={proposal}
-      discussions={discussions.data?.proposalDiscussions}
+      discussions={discussions.data?.records}
     />
   );
 };

@@ -68,6 +68,16 @@ export function buildReviewTimeline(
       };
       events.set(key, event);
     }
+    // A cached legacy proposal response can lack metadata now available from
+    // the related Meeting; fill gaps without replacing existing history.
+    event.meetingRecordUrl ||= safeSourceUrl(entry.meeting.meetingRecordUrl);
+    if (
+      !Number.isFinite(Date.parse(event.meetingDate ?? "")) &&
+      Number.isFinite(Date.parse(entry.meeting.meetingDate ?? ""))
+    ) {
+      event.meetingDate = entry.meeting.meetingDate;
+      event.label = meetingLabel(entry);
+    }
     if (!event.excerpts.some((excerpt) => excerpt.id === entry.id))
       event.excerpts.push(entry);
   }
