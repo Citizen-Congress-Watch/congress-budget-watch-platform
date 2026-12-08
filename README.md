@@ -20,7 +20,8 @@ API without `proposalDiscussions` falls back to existing meeting stages, while a
 empty new table needs no placeholder records or edits to existing proposals.
 Other failures stay isolated from the main proposal query. Once published
 excerpts are imported and linked, they appear without another frontend release.
-The production workflow explicitly disables the demonstration route and runs
+The production workflow excludes the demonstration route at route registration
+and verifies that neither the route nor its demo payload is emitted. It also runs
 the compatibility tests before building.
 After changing schema or queries, run `pnpm codegen`; a local backend schema can
 also be used with `GRAPHQL_SCHEMA_PATH=../Lilith/packages/ly-budget/schema.graphql`.
@@ -35,11 +36,9 @@ Keep this preview flag off in production.
 After building, `pnpm preview:discussions` serves the local preview on
 `http://127.0.0.1:4173/preview/budget-discussions` with the same dev API proxy.
 
-`deploy-preview.sh` builds a separate Cloud Run website, `budget-watch-web-dev`,
-in project `ccw-tw`. Its same-origin `/api/graphql` proxy targets only the dev
-GraphQL service. Run with the intended gcloud account selected, or set
-`CLOUDSDK_CORE_ACCOUNT` for that invocation. Website access policy is separate
-from the authenticated Keystone CMS.
+Frontend testing uses the existing `readr-media/congress-budget-watch-platform`
+repository and its GitHub Pages deployment. Production frontend and backend
+deployments require explicit user confirmation.
 
 ## Project Structure
 

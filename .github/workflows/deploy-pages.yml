@@ -43,6 +43,9 @@ jobs:
           VITE_DISCUSSIONS_ENABLED: "true"
           VITE_DISCUSSION_PREVIEW: "false"
         run: pnpm build
+      - name: Check production excludes the demonstration
+        if: github.repository == 'Citizen-Congress-Watch/congress-budget-watch-platform'
+        run: pnpm check:production-build
       - name: Copy fallback
         run: cp build/client/index.html build/client/404.html
       - name: Write custom domain file
