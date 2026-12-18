@@ -128,6 +128,11 @@ const buildHierarchy = (
 
   // Sanitize data to ensure all values are valid
   const sanitizedData = sanitizeNodeData(data);
+  // A total-only view still needs a finite enclosing radius. This is a layout
+  // weight on the frame, never an ordinary proposal or a financial subtotal.
+  if (sanitizedData.totalReductions?.length && !sanitizedData.children?.length) {
+    sanitizedData.value = 1;
+  }
 
   return d3
     .pack<NodeDatum>()
@@ -274,7 +279,7 @@ export const useCirclePackChart = ({
 
     const hierarchy = buildHierarchy(data, widthValue, heightValue, paddingAccessor);
     const isMobile = widthValue < MOBILE_BREAKPOINT;
-    const focusNode = (isMobile && findLargestChild(hierarchy)) || hierarchy;
+    const focusNode = (!data.totalReductions?.length && isMobile && findLargestChild(hierarchy)) || hierarchy;
     const totalNodes = hierarchy.descendants().length;
     const disableAnimations =
       totalNodes > ANIMATION_CONFIG.thresholds.disableAnimationsAfter;
@@ -328,7 +333,7 @@ export const useCirclePackChart = ({
 
     const nodesData: d3.HierarchyCircularNode<NodeDatum>[] = root
       .descendants()
-      .slice(1) as d3.HierarchyCircularNode<NodeDatum>[];
+      .filter(node => node.depth > 0 || node.data.totalReductions?.length) as d3.HierarchyCircularNode<NodeDatum>[];
 
     const getRenderedCoords = (node: d3.HierarchyCircularNode<NodeDatum>): { x: number; y: number } => {
       const override = randomizedSmallNodePositions.get(node.data.id);
@@ -378,7 +383,7 @@ export const useCirclePackChart = ({
       .append("circle")
       .attr("class", "node-base-circle")
       .attr("r", (d) => d.r)
-      .attr("fill", (d) => d.data.color ?? (d.children ? color(d.depth) : "white"))
+      .attr("fill", (d) => d.data.totalReductions?.length ? "#fffbeb" : d.data.color ?? (d.children ? color(d.depth) : "white"))
       .attr("stroke", (d) => getNodeStrokeStyle(d).stroke)
       .attr("stroke-width", (d) => getNodeStrokeStyle(d).strokeWidth)
       .attr("stroke-dasharray", (d) => getNodeStrokeStyle(d).strokeDasharray);
@@ -503,7 +508,7 @@ export const useCirclePackChart = ({
 
       node
         .selectAll<SVGCircleElement, d3.HierarchyCircularNode<NodeDatum>>(".node-base-circle")
-        .attr("r", (d) => d.r * k)
+        .attr("r", (d) => Math.max(0, d.r * k - (d.data.totalReductions?.length ? 3 : 0)))
         .attr("stroke", (d) => getNodeStrokeStyle(d).stroke)
         .attr("stroke-width", (d) => getNodeStrokeStyle(d).strokeWidth)
         .attr("stroke-dasharray", (d) => getNodeStrokeStyle(d).strokeDasharray);
@@ -525,7 +530,10 @@ export const useCirclePackChart = ({
       } = {}
     ) => {
       const { x: targetX, y: targetY } = getRenderedCoords(target);
-      const targetView: [number, number, number] = [targetX, targetY, target.r * 2];
+      const frameScale = target === root && root.data.totalReductions?.length
+        ? width / Math.min(width, height)
+        : 1;
+      const targetView: [number, number, number] = [targetX, targetY, target.r * 2 * frameScale];
       const transform = viewToTransform(targetView);
       const shouldAnimate = animationsEnabled && duration !== undefined && duration > 0;
 
