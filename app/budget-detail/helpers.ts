@@ -26,7 +26,6 @@ export type TimelineItem = {
  */
 export type MergedProposalInfo = {
   id: string;
-  date: string;
   proposers: string;
   isParent?: boolean;
 };
@@ -325,7 +324,6 @@ export function formatMergedProposals(
 
   return normalized.map(({ raw, isParent }, index) => ({
     id: raw?.id ?? `unknown-${index}`,
-    date: "2025/08/01", // TODO: 如果 API 有提供日期，使用實際日期
     proposers:
       raw?.proposers
         ?.map((p) => p?.name)
