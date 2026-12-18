@@ -148,7 +148,7 @@ const useVisualizationState = (): UseVisualizationStateResult => {
     }
   }, []);
 
-  const allProposals = useMemo(() => mapVisualizationProposals(data), [data]);
+  const allProposals = useMemo(() => mapVisualizationProposals(data).filter(proposal => !proposal.isTotalReduction), [data]);
 
   const legislatorOptions = useMemo<SelectOption[]>(() => {
     const unique = new Map<string, SelectOption>();
@@ -378,6 +378,7 @@ const useVisualizationState = (): UseVisualizationStateResult => {
           VisualizationProposalBaseFragmentDoc,
           proposalWithContext
         );
+        if (base.isTotalReduction) return true;
         const proposalId = base.id;
         return proposalId != null && filteredIds?.has(proposalId);
       }) ?? [];
