@@ -1,4 +1,4 @@
-import{g as s}from"./gql-D_WAb9po.js";import{j as d}from"./jsx-runtime-DIehjWz1.js";s(`
+import{g as s}from"./gql-i47Qhpt5.js";import{j as d}from"./jsx-runtime-DIehjWz1.js";s(`
   query GetBudgetsWithGovernment {
     budgets {
       id
@@ -67,6 +67,7 @@ import{g as s}from"./gql-D_WAb9po.js";import{j as d}from"./jsx-runtime-DIehjWz1.
       result
       freezeAmount
       reductionAmount
+      isTotalReduction
       cost
       budgetImageUrl
       proposalTypes
@@ -115,6 +116,7 @@ import{g as s}from"./gql-D_WAb9po.js";import{j as d}from"./jsx-runtime-DIehjWz1.
       result
       freezeAmount
       reductionAmount
+      isTotalReduction
       cost
       budgetImageUrls
       budgetImageUrl
@@ -263,6 +265,7 @@ import{g as s}from"./gql-D_WAb9po.js";import{j as d}from"./jsx-runtime-DIehjWz1.
       result
       freezeAmount
       reductionAmount
+      isTotalReduction
       cost
       proposalTypes
       react_angry
@@ -272,6 +275,7 @@ import{g as s}from"./gql-D_WAb9po.js";import{j as d}from"./jsx-runtime-DIehjWz1.
       government {
         id
         name
+        category
       }
       budget {
         id
@@ -315,9 +319,14 @@ import{g as s}from"./gql-D_WAb9po.js";import{j as d}from"./jsx-runtime-DIehjWz1.
       year
     }
   }
-`),i={all:["budgetYear"],list:(e=0,a=1)=>[...i.all,"list",{skip:e,take:a}],latest:()=>[...i.all,"latest"],years:()=>[...i.all,"years"]},G=s(`
-  query GetVisualizationProposals($where: ProposalWhereInput!) {
+`),i={all:["budgetYear"],list:(e=0,a=1)=>[...i.all,"list",{skip:e,take:a}],latest:()=>[...i.all,"latest"],years:()=>[...i.all,"years"]},$=s(`
+  query GetVisualizationProposals(
+    $where: ProposalWhereInput!
+    $take: Int = 100
+  ) {
     proposals(
+      take: $take
+      orderBy: [{ id: asc }]
       where: {
         AND: [
           $where
@@ -329,6 +338,7 @@ import{g as s}from"./gql-D_WAb9po.js";import{j as d}from"./jsx-runtime-DIehjWz1.
         ]
       }
     ) {
+      id
       ...VisualizationProposalWithContext
     }
   }
@@ -348,6 +358,7 @@ import{g as s}from"./gql-D_WAb9po.js";import{j as d}from"./jsx-runtime-DIehjWz1.
     id
     freezeAmount
     reductionAmount
+    isTotalReduction
     proposalTypes
     coSigners {
       id
@@ -362,4 +373,4 @@ import{g as s}from"./gql-D_WAb9po.js";import{j as d}from"./jsx-runtime-DIehjWz1.
       }
     }
   }
-`),u="/".replace(/\/$/,""),m=`${u}/`,I=500,y=/^([a-z][a-z\d+\-.]*:)?\/\//i,$=({src:e,...a})=>{const o=y.test(e)?e:`${m}${e.startsWith("/")?e.slice(1):e}`;return d.jsx("img",{src:o,...a})};export{A as G,$ as I,I as S,E as U,S as a,b,_ as c,R as d,i as e,m as f,T as g,G as h,h as i,r as j,P as k,l,t as p};
+`),u="/".replace(/\/$/,""),m=`${u}/`,I=500,c=/^([a-z][a-z\d+\-.]*:)?\/\//i,G=({src:e,...a})=>{const o=c.test(e)?e:`${m}${e.startsWith("/")?e.slice(1):e}`;return d.jsx("img",{src:o,...a})};export{A as G,G as I,I as S,E as U,S as a,b,_ as c,R as d,i as e,m as f,T as g,$ as h,h as i,r as j,P as k,l,t as p};
