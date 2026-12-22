@@ -46,12 +46,12 @@ type BudgetTableProps = {
 
 const DesktopTableHeader = () => {
   const headerCellClasses =
-    "flex items-center justify-center border-y-2 text-sm text-center md:px-2 md:py-3.5 lg:px-4 lg:py-7";
+    "flex items-center justify-center text-sm text-center md:px-2 md:py-3.5 lg:px-4 lg:py-7";
 
   return (
     <div
       data-budget-table-header
-      className={`grid-rows-auto sticky top-0 z-20 grid ${DESKTOP_GRID_COLS} bg-gray-100 font-bold`}
+      className={`grid-rows-auto sticky top-0 z-20 grid ${DESKTOP_GRID_COLS} border-y-2 bg-gray-100 px-4 font-bold`}
     >
       <div className={headerCellClasses}>編號</div>
       <div className={headerCellClasses}>部會</div>
@@ -399,7 +399,7 @@ const BudgetTable = ({
         <div className="space-y-10">
           {data.map((item) => (
             <div key={item.id}>
-              <div className={`grid ${DESKTOP_GRID_COLS}`}>
+              <div className={`grid ${DESKTOP_GRID_COLS} px-4 pb-4`}>
                 <DesktopTableRow
                   item={item}
                   onDepartmentSelect={onDepartmentSelect}
