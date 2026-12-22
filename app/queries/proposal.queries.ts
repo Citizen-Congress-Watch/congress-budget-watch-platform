@@ -13,6 +13,7 @@ export const GET_PROPOSALS_QUERY = graphql(`
       result
       freezeAmount
       reductionAmount
+      isTotalReduction
       cost
       budgetImageUrl
       proposalTypes
@@ -63,6 +64,7 @@ export const GET_PROPOSAL_BY_ID_QUERY = graphql(`
       result
       freezeAmount
       reductionAmount
+      isTotalReduction
       cost
       budgetImageUrls
       budgetImageUrl
@@ -266,6 +268,7 @@ export const GET_PAGINATED_PROPOSALS_QUERY = graphql(`
       result
       freezeAmount
       reductionAmount
+      isTotalReduction
       cost
       proposalTypes
       react_angry
@@ -275,6 +278,7 @@ export const GET_PAGINATED_PROPOSALS_QUERY = graphql(`
       government {
         id
         name
+        category
       }
       budget {
         id
