@@ -241,6 +241,8 @@ export function proposalToBudgetTableData(
     id: prop("id"),
     sequence: () => 0,
     department: flow(get("government.name"), defaultTo("部會")),
+    departmentId: (p: ProposalInput) => p.government?.id ?? null,
+    departmentCategory: (p: ProposalInput) => p.government?.category ?? null,
     date: (p: ProposalInput) => getLatestMeetingDate(p.meetings), // 重新使用 getLatestMeetingDate
     stage: (proposal: ProposalInput) =>
       getLatestCommitteeName(
